@@ -31,4 +31,5 @@ coverage/
 meshtastic-bot/meshtastic-bot
 
 # AI
-.claude
+**/.claude/*
+!/.claude/settings.json
